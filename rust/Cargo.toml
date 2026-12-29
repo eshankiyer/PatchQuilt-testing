@@ -14,7 +14,7 @@ categories = ["game-development"]
 crate-type = ["cdylib"]
 
 [dependencies]
-pumpkin = { git = "https://github.com/Pumpkin-MC/Pumpkin.git", branch = "master", package = "pumpkin" }
+pumpkin = { git = "https://github.com/Pumpkin-MC/Pumpkin.git", branch = "master", package = "pumpkin-core" }
 pumpkin-api-macros = { git = "https://github.com/Pumpkin-MC/Pumpkin.git", branch = "master", package = "pumpkin-api-macros" }
 tokio = { version = "1", features = ["io-util", "process", "sync", "time"] }
 tracing = "0.1"
